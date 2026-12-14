@@ -1,6 +1,6 @@
 module github.com/paketo-buildpacks/poetry/retrieval
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/joshuatcasey/collections v0.5.0
